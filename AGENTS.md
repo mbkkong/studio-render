@@ -9,6 +9,16 @@ The GPU render image for Blender films: `Dockerfile` (RunPod's base image plus B
 - **Pin actions by commit SHA** with the release in a comment, as the workflow does now.
 - After a change, check the run (`gh run list`), then pull the new tag anonymously to prove it is public before a render depends on it.
 
+## Code graph (graphify)
+
+This folder may have a graphify graph in `graphify-out/` (built locally on each machine, never committed or synced).
+If it is there, use the `graphify` skill: for where-is, what-calls and how-does-this-connect questions, start with
+`graphify query "<question>"`, `graphify explain "<name>"` or `graphify affected "<name>"`, then open the files it
+names. The graph is a map of the last build, not the source: confirm anything you act on in the files, and trust a
+"may be STALE" warning. If it is missing, build it with `graphify update .` (code only, no API key); after changing
+code here, run `graphify update .` again. Never run `graphify install`, `graphify <platform> install`, `extract` or
+`label`, and never add a graphify MCP server.
+
 ## Layout
 
 | Path | What is in it |
