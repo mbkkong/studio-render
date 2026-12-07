@@ -25,4 +25,4 @@ code here, run `graphify update .` again. Never run `graphify install`, `graphif
 |------|---------------|
 | `Dockerfile` | The image |
 | `.github/workflows/publish-image.yml` | Build and push to GHCR on a change to the Dockerfile or the workflow, or by hand |
-| `knowledge/` | What is known about this repository (`knowledge/memory/MEMORY.md` is the index) |
+| `knowledge/` | What is known about this repository (`docs/MEMORY.md` is the index) |
